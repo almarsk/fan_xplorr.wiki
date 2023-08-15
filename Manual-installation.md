@@ -4,6 +4,7 @@ The steps that need to be taken are (we assume, that you have successfully navig
 the fan_xplorr folder):
 
 ****MacOS/Linux:****
+
 Making the run scripts executable:
 ```sh
 chmod +x rnm
@@ -37,7 +38,7 @@ venv/bin/python setup/process_data_just_words.py
 
 
 
-**Windows:**
+****Windows:****
 
 Starting a virtual environment:
 ```sh
