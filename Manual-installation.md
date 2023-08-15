@@ -5,10 +5,10 @@ the fan_xplorr folder):
 
 MacOS/Linux:
 Making the run scripts executable:
-''sh
+'''sh
 chmod +x rnm
 chmod +x xplor
-''
+'''
 
 Starting a virtual environment:
 python3 -m venv venv
