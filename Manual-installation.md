@@ -3,7 +3,7 @@ In case you ran into trouble with the installation wizard, feel free to start an
 The steps that need to be taken are (we assume, that you have successfully navigated inside of
 the fan_xplorr folder):
 
-**********MacOS/Linux:************
+**********MacOS/Linux:**********
 Making the run scripts executable:
 ```sh
 chmod +x rnm
@@ -37,7 +37,7 @@ venv/bin/python setup/process_data_just_words.py
 
 
 
-***********Windows:***********
+**********Windows:**********
 
 Starting a virtual environment:
 ```sh
